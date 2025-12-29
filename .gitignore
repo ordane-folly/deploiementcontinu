@@ -1,0 +1,10 @@
+# Node
+frontend/node_modules
+frontend/dist
+
+# Laravel
+bakend/vendor
+bakend/.env
+
+# Logs
+*.log
